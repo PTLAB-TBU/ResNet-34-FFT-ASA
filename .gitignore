@@ -1,0 +1,17 @@
+/dataset/*
+
+!/dataset/.gitkeep
+/results/models/
+/dataset_fft/*
+!/dataset_fft/.gitkeep
+# Ignore Python bytecode cache directories
+__pycache__/
+**/__pycache__/
+_pycache_/
+
+cd/*
+/custom_dataset/
+
+/SPAI_dataset/
+/SPAI_fft/
+/robustnes_fft/
