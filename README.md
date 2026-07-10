@@ -17,6 +17,9 @@ This repository provides comprehensive details regarding dataset sources and acq
 
 The experimental framework utilizes a partitioned dataset structure, with training, validation, and testing manifests provided as CSV files within the `primary_dataset` directory.
 
+- **Used seeds:** [env/used_seeds.csv](env/used_seeds.csv)
+- **Used env:** [env/requirements.txt](env/requirements.txt)
+
 ---
 
 ## 👥 Authors and Contact
