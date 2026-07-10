@@ -1,6 +1,6 @@
 # ResNet34-FFT ASA
 
-> **Official repository for the paper:** *"Frequency Does Not Lie: AI-Generated Image Detection via ResNet-34-FFT with Advanced Stochastic Augmentation"*
+> **Official repository for the paper:** *"Frequency-domain ResNet-34 with stochastic augmentation enhances detection of AI-generated images"*
 > 📄 [Read the Paper ](https://link-to-your-paper.com) | [ PT LAB](https://ptlab.fai.utb.cz/) | [ A.I.Lab](https://ailab.fai.utb.cz/) 
 
 ---
