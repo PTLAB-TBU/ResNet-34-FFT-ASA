@@ -22,6 +22,20 @@ The experimental framework utilizes a partitioned dataset structure, with traini
 
 ---
 
+## 📦 Pre-trained Models
+
+Official pre-trained weights for the ResNet-34-FFT ASA model are available in the [Releases](https://github.com/PTLAB-TBU/ResNet-34-FFT-ASA/releases/tag/v1.0) section. The best-performing model (Seed 626) achieves **95.7% AUC** on the SPAI benchmark and **95.6% accuracy** on the internal test set.
+
+---
+
+## 🛠️ Scripts
+
+The `scripts` directory contains utility scripts for data validation and model evaluation:
+
+- [`check_duplicates.py`](scripts/check_duplicates.py): A script to detect near-duplicate images and data leakage across dataset splits and benchmarks using perceptual hashing (pHash) and filename matching.
+
+---
+
 ## 👥 Authors and Contact
 
 This research was conducted by the following authors. Should you have any inquiries regarding the paper, the methodology, or the codebase, please do not hesitate to reach out to us.
